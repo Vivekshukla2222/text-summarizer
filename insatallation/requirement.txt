@@ -7,4 +7,7 @@ streamlit>=1.29.0
 accelerate>=0.25.0
 pypdf
 peft >= 0.6.0
+torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+
 torch torchvision torchaudio
